@@ -1,0 +1,14 @@
+*{
+  padding: 0;
+  margin: 0;
+
+}
+
+html,body{
+  height: 100vh;
+  overflow-x: hidden;
+  font-family: 'Roboto', sans-serif;
+  scroll-behavior: smooth;
+  background: linear-gradient(135deg, #fbc2eb, #a6c1ee, #f6d365, #fda085);
+ color: #333;
+}

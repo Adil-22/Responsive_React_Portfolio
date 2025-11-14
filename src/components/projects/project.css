@@ -1,0 +1,96 @@
+.project-section {
+  min-height: 100vh;
+  background: linear-gradient(135deg, #fbc2eb, #a6c1ee, #f6d365, #fda085);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 60px 20px;
+}
+
+.section-title {
+  font-size: 1.8rem;
+  font-weight: bold;
+  color: white;
+  margin-bottom: 40px;
+  text-align: center;
+}
+
+.project-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(330px, 1fr));
+  gap: 40px;
+  justify-items: center;
+  width: 100%;
+  max-width: 1200px;
+}
+
+.project-card {
+  background-color: black;
+  border: 3px solid white;
+  border-radius: 20px;
+  padding: 20px;
+  color: white;
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.4);
+  transition: all 0.4s ease-in-out;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+}
+
+.project-card:hover {
+  transform: scale(1.07);
+  border: 3px solid blue;
+}
+
+.project-img {
+  width: 100%;
+  height: 180px;
+  object-fit: cover;
+  border-radius: 10px;
+  margin-bottom: 15px;
+}
+
+.project-card h3 {
+  color: #4da3ff;
+  margin-bottom: 10px;
+}
+
+.project-card p {
+  font-size: 0.9rem;
+  color: #f1f1f1;
+  margin-bottom: 10px;
+}
+
+.tech-stack {
+  font-weight: bold;
+  color: #4da3ff;
+  margin-bottom: 15px;
+}
+
+.btn-group {
+  display: flex;
+  gap: 12px;
+}
+
+.btn {
+  background: white;
+  color: black;
+  border-radius: 20px;
+  padding: 6px 16px;
+  text-decoration: none;
+  font-weight: 600;
+  border: 2px solid transparent;
+  transition: all 0.3s ease;
+}
+
+.btn:hover {
+  border-color: blue;
+  background-color: blue;
+  color: white;
+}
+
+.coming-soon {
+  opacity: 0.8;
+  background: #111;
+}

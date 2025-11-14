@@ -1,0 +1,166 @@
+/* === Navbar Main Styles === */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: linear-gradient(135deg, #fbc2eb, #a6c1ee, #f6d365, #fda085);
+  padding: 15px 60px;
+  border-radius: 10px;
+  position: sticky;
+  width: 100%;
+  top: 0;
+  
+}
+
+/* === Navigation Links === */
+.navbar ul {
+  display: flex;
+  list-style: none;
+  gap: 80px;
+  margin-left: 130px;
+  padding: 0;
+}
+
+.navbar ul li a {
+  text-decoration: none;
+  font-size: 22px;
+  font-weight: 600;
+  color: black;
+  transition: color 0.3s, transform 0.2s;
+}
+
+.navbar ul li a:hover,
+.navbar ul li a.active {
+  color: purple;
+  transform: scale(1.1);
+}
+
+/* === Social Icons === */
+.icon {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+
+.icon i {
+  font-size: 28px;
+  color: white;
+  cursor: pointer;
+  transition: transform 0.3s, color 0.3s;
+}
+
+.icon .linkedin:hover {
+  color: rgb(69, 69, 232);
+  transform: scale(1.2);
+}
+.icon .github:hover {
+  color:black;
+  transform: scale(1.2);
+}
+
+/* === Contact Button === */
+
+ul li button{
+  background: linear-gradient(135deg, #fbc2eb, #a6c1ee, #f6d365, #fda085);
+ 
+  border: 2px solid black;
+  color: black;
+  padding: 10px 20px;
+  
+  border-radius: 30px;
+  cursor: pointer;
+  transition: background 0.3s ease;
+
+} 
+
+ul li button:hover {
+  scale: 1.1;
+}
+
+.nav-btn a {
+  color:black;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+/* === Hamburger Menu Icon === */
+.menu {
+  display: none;
+  flex-direction: column;
+  justify-content: space-between;
+  width: 28px;
+  height: 22px;
+  cursor: pointer;
+}
+
+.menu span {
+  height: 3px;
+  width: 100%;
+  background-color: black;
+  border-radius: 2px;
+  transition: all 0.3s;
+}
+
+/* === Responsive Styling === */
+@media (max-width: 768px) {
+  .navbar {
+    flex-direction: column;
+    align-items: flex-start;
+    padding: 5px 15px;
+   
+  }
+
+  .navbar.icon i {
+      display: block;
+      margin-left: 150px;
+  }
+  .navbar ul {
+    display: none;
+    flex-direction: column;
+    width: 100%;
+    background: linear-gradient(135deg, #fbc2eb, #a6c1ee, #f6d365, #fda085);
+    border-radius: 10px;
+    margin-top: 10px;
+    /* padding: 10px 0; */
+    text-align: center;
+  }
+
+  /* Show nav when toggled */
+  .navbar ul.open {
+    display: flex;
+    animation: slideDown 0.4s ease;
+  }
+
+  /* Slide-down animation */
+  @keyframes slideDown {
+    from {
+      opacity: 0;
+      transform: translateY(-10px);
+    }
+    to {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  }
+
+  .navbar ul li {
+    margin-right: 15rem;
+   
+  }
+
+  .navbar ul li a {
+    color: black;
+    font-weight: bold;
+  }
+
+  .menu {
+    display: flex;
+    position:absolute;
+    top: 20px;
+    right: 45px;
+  }
+
+  /* Hide icons and contact button for mobile */
+  
+ 
+}
